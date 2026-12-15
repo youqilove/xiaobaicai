@@ -1,0 +1,11 @@
+# Godot 4 缓存与本地文件
+.godot/
+*.translation
+
+# 本地日志 / 调试输出
+*.log
+*.err
+
+# 系统文件
+Thumbs.db
+.DS_Store

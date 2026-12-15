@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bwax25dfull01"]
+
+[ext_resource type="Script" path="res://scripts/wax_25d.gd" id="1_wax"]
+
+[node name="Wax25D" type="Node2D"]
+script = ExtResource("1_wax")
